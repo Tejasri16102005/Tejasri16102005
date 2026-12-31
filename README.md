@@ -1,4 +1,4 @@
-# Hi, I'm Teja Sri Gudimetla! 👋
+# Hi, I'm Teja Sri Gudimetla! 
 
 ### Aspiring AI/ML Engineer | Python Developer | Machine Learning Enthusiast
 
